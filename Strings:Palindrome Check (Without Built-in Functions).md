@@ -13,16 +13,17 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 ```
-a=input()
+a='google'
 b=a[::-1]
 if a==b:
-    print("The entered string is palindrome")
+    print(f"{a} is palindrome")
 else:
-    print("The entered string is not palindrome")
+    print(f"{a} is not palindrome")
 ```
 ## Output
 
-<img width="1118" height="397" alt="image" src="https://github.com/user-attachments/assets/a0b79776-bbaa-4fa6-8eb8-6567bf82b346" />
+<img width="522" height="212" alt="image" src="https://github.com/user-attachments/assets/d8c2e82b-f005-4c5f-bc9a-74ebe82a06e5" />
+
 
 ## Result
 Thus, the Python program to check whether the string "malayalam" is a palindrome or not, without using built-in palindrome checking functions is created successfully.
